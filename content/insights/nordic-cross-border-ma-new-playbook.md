@@ -223,8 +223,6 @@ Architectural.
 
 It requires neutral analysts, not storytellers.
 
-Machine gun clarity.
-
 Clean the cap table.
 
 Fix the debt stack.

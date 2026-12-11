@@ -240,7 +240,7 @@ This is the new landscape.
 
 ### Phase II:
 
-- INTERNAL BYPASS : ADVANCED STRUCTURAL DEPTH THE DATA ROOM AS A WEAPON In unprepared deals, the data room is a storage closet.
+- THE DATA ROOM AS A WEAPON In unprepared deals, the data room is a storage closet.
 
 In prepared deals, the data room is a weapon.
 

@@ -83,8 +83,6 @@ Acquirers do not chase stories; they chase certainty.
 
 Institutional-grade FP&A converts chaos into certainty.
 
-Machine gun clarity.
-
 Buyers pay for clarity.
 
 Uncertainty discounts.
@@ -259,8 +257,6 @@ FP&A is stewardship made visible.
 
 A covenant, not a spreadsheet.
 
-Machine gun truth.
-
 Order persuades.
 
 Discipline multiplies.
@@ -286,8 +282,6 @@ When you remove friction, you raise the multiple.
 When you raise the multiple, you build generational outcomes.
 
 This is the architect’s work.
-
-THE INTERNAL BYPASS
 
 - THE ADVANCED STRUCTURAL ANALYSIS We now transition to the deep mechanics.
 
@@ -446,7 +440,7 @@ They impose order on the deal.
 
 They build a financial architecture that no institutional acquirer can diminish.
 
-Machine gun clarity. Order is power. Architecture wins.
+Order is power. Architecture wins.
 
 Exit multiples follow.
 

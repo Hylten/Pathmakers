@@ -93,7 +93,6 @@ It must be mechanical, not speculative.
 
 It must be engineered through a simple doctrine: harden assets, increase interpretability, reduce jurisdictional ambiguity, accelerate buyer conviction.
 
-Machine gun cadence.
 Hard rules. Short vectors. Define collateral. Isolate risk. Align jurisdictions.
 
 Compress diligence.
@@ -197,8 +196,6 @@ Sellers see uplift. Lenders see clarity. Valuations stabilize.
 Deal velocity increases.
 
 Cross‑border friction drops.
-
-Machine gun view.
 
 Shift assets.
 
@@ -380,8 +377,6 @@ Use acquisition financing as the expansion vector.
 
 Translate collateral advantage into acquisition velocity.
 
-Machine gun clarity.
-
 One deal.
 
 One optimized capital curve.
@@ -450,7 +445,7 @@ Oil and gas operations face unique cross‑border valuation volatility.
 Yet asset registers, equipment mobility, and receivables from tier‑one offtakers create compelling collateral pools when correctly structured.
 
 Most operators fail because they present assets as accounting entries rather than financeable instruments.
-Machine gun. List assets. Verify titles. Map mobility. Define enforceability.
+List assets. Verify titles. Map mobility. Define enforceability.
 
 Extract liquidity.
 

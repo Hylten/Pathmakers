@@ -207,12 +207,6 @@ Machine-gun clarity again: Ambiguity kills deals.
 
 Alignment builds deals. Intent closes deals. PHASE THREE.
 
-INTERNAL BYPASS .
-
-VARIED SYNTAX.
-
-FULL DEPTH.
-
 Consider the current sourcing ecosystem.
 
 Auctions dominate because they create compressed theatrics that mimic momentum.

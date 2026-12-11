@@ -378,8 +378,6 @@ Exit readiness is the only scalable defense.
 
 It is also the only scalable advantage.
 
-Machine gun sentences.
-
 Precision follows.
 
 Cut friction fast.

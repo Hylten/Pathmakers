@@ -77,8 +77,6 @@ Most operators treat collateral like a bucket.
 
 We treat it like a chessboard.
 
-Machine gun.
-
 Short bursts.
 
 Clean architecture.
@@ -309,8 +307,6 @@ Buyers smell disorder instantly.
 They price it aggressively.
 
 The Pathmaker Approach eliminates that.
-
-Machine gun.
 
 Hard tone.
 

@@ -241,7 +241,7 @@ Build confidence.
 
 Build leverage. .
 
-.,.--....--,, INTERNAL BYPASS Layered Architecture and Extended Depth (Full 1500+ Word Structural Briefing) We expand.
+We expand.
 
 Every mid‑market exit contains three invisible battles:
 

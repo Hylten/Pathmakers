@@ -25,7 +25,7 @@ The difference is structural, not motivational.
 
 Tactical intelligence behaves like compound interest on decision-making: invisible early, overpowering later.
 
-Machine gun truth: Information is leverage.
+Information is leverage.
 
 Discipline is compounding.
 

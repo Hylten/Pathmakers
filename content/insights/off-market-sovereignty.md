@@ -117,7 +117,7 @@ Precision.
 
 When a founder has built a company with discipline, the exit should match the architecture of the build: controlled, sober, intentional.
 
-Machine gun: Noise destroys value.
+Noise destroys value.
 
 Confusion weakens position.
 
@@ -156,8 +156,6 @@ They need sellers who have prepared their financial house, their operational hou
 Exit readiness is not a document.
 
 Exit readiness is a posture.
-
-INTERNAL BYPASS (
 
 ### Phase II:
 

@@ -346,8 +346,6 @@ They negotiate from confidence.
 
 They negotiate from control.
 
-Machine gun logic.
-
 No drift.
 
 No padding.

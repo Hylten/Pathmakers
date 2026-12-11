@@ -155,8 +155,6 @@ Hard systems.
 
 Hard cycles.
 
-Machine gun clarity.
-
 Sovereign wealth funds also move differently across jurisdictions.
 
 Their cost of capital is lower.

@@ -73,8 +73,6 @@ Role elevation.
 
 Status hardening.
 
-Machine gun lines.
-
 Clean logic.
 
 No fillers.

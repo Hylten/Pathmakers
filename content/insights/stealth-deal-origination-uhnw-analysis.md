@@ -107,7 +107,7 @@ Not as a trend.
 
 As a structural correction.
 
-Machine gun: Quiet channels win.
+Quiet channels win.
 
 Noise drains value.
 
@@ -379,7 +379,7 @@ The UHNW investor who stays in the visible lanes will receive the leftovers.
 
 The investor who moves into the silent channels will become the gravitational point of the mid‑market’s best operators.
 
-Machine gun close: Quiet is power.
+Quiet is power.
 
 Access is restricted to approved mandates.
 

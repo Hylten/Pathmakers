@@ -57,8 +57,6 @@ This briefing frames the Nordic carve-out landscape through three operational pi
 
 The Analyst Team writes from pathmaker mode: fast logic, sharp syntax, institutional grade.
 
-Machine gun cadence.
-
 Clean punches.
 
 No drift.
@@ -398,8 +396,6 @@ CARVE-OUT MECHANICS: THE NORDIC REALITY Nordic carve-outs demand technical rigor
 - Local audit trails must meet statutory granularity The market’s expectation: assets are market-ready, not concept-ready.
 
 Principal-level readiness means controlling every module.
-
-Machine gun lines.
 
 Short.
 

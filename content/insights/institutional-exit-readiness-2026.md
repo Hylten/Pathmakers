@@ -141,8 +141,6 @@ The valuation premium is a byproduct of structural integrity.
 
 Not the other way around.
 
-Machine gun clarity.
-
 Order is a moat.
 
 Preparation is leverage.

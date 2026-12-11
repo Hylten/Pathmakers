@@ -247,8 +247,6 @@ Ambiguity is negligence.
 
 Founders who refuse to clarify their own business architecture effectively invite buyers to rewrite it for them-and rewrite the price in the process.
 
-INTERNAL BYPASS (
-
 ### Phase III: ) Mixed syntax. Some short.
 
 Some long.
